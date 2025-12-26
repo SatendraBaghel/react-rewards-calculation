@@ -1,0 +1,27 @@
+[
+  { "id": 1, "customerId": "C001", "customerName": "Aman", "product": "Shoes", "date": "2023-12-05", "amount": 120.75 },
+  { "id": 2, "customerId": "C001", "customerName": "Aman", "product": "Hat", "date": "2024-01-08", "amount": 90.50 },
+  { "id": 3, "customerId": "C001", "customerName": "Aman", "product": "Jacket", "date": "2024-02-12", "amount": 180.20 },
+  { "id": 4, "customerId": "C001", "customerName": "Aman", "product": "Bag", "date": "2025-01-15", "amount": 45.00 },
+  { "id": 5, "customerId": "C001", "customerName": "Aman", "product": "Watch", "date": "2025-02-10", "amount": 220.10 },
+
+  { "id": 6, "customerId": "C002", "customerName": "Rohit", "product": "Phone", "date": "2023-12-18", "amount": 200.25 },
+  { "id": 7, "customerId": "C002", "customerName": "Rohit", "product": "Shoes", "date": "2024-01-22", "amount": 75.00 },
+  { "id": 8, "customerId": "C002", "customerName": "Rohit", "product": "Wallet", "date": "2024-02-03", "amount": 130.40 },
+  { "id": 9, "customerId": "C002", "customerName": "Rohit", "product": "Cap", "date": "2025-01-05", "amount": 60.90 },
+  { "id": 10, "customerId": "C002", "customerName": "Rohit", "product": "Jacket", "date": "2025-02-25", "amount": 175.55 },
+
+  { "id": 11, "customerId": "C003", "customerName": "Neha", "product": "Bag", "date": "2023-12-10", "amount": 95.60 },
+  { "id": 12, "customerId": "C003", "customerName": "Neha", "product": "Dress", "date": "2024-01-14", "amount": 160.80 },
+  { "id": 13, "customerId": "C003", "customerName": "Neha", "product": "Perfume", "date": "2024-02-20", "amount": 45.00 },
+  { "id": 14, "customerId": "C003", "customerName": "Neha", "product": "Shoes", "date": "2025-01-18", "amount": 110.75 },
+  { "id": 15, "customerId": "C003", "customerName": "Neha", "product": "Handbag", "date": "2025-02-07", "amount": 89.30 },
+
+  { "id": 16, "customerId": "C004", "customerName": "Pooja", "product": "Phone", "date": "2023-12-28", "amount": 220.10 },
+  { "id": 17, "customerId": "C004", "customerName": "Pooja", "product": "Headphones", "date": "2024-01-03", "amount": 110.75 },
+  { "id": 18, "customerId": "C004", "customerName": "Pooja", "product": "Shoes", "date": "2024-02-11", "amount": 89.30 },
+  { "id": 19, "customerId": "C004", "customerName": "Pooja", "product": "Watch", "date": "2025-01-20", "amount": 140.00 },
+  { "id": 20, "customerId": "C004", "customerName": "Pooja", "product": "Cap", "date": "2025-02-02", "amount": 60.90 }
+
+ 
+]
